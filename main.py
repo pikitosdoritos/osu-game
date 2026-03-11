@@ -25,7 +25,7 @@ def position_valid(x, y, ignore=None):
         dx = dot[0] - x
         dy = dot[1] - y
 
-        if dx * dx + dy * dy < min_dist:
+        if dx * dx + dy * dy < min_dist: 
             return False
         
     return True
