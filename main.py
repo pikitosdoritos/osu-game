@@ -19,3 +19,18 @@ while running:
     for event in pygame.event.get():
         if event.type == pygame.QUIT:
             running = False
+            
+        if event.type == pygame.MOUSEBUTTONDOWN:
+            mx, my = pygame.mouse.get_pos()
+            
+            for dot in dots:
+                if (dot[0] - mx) ** 2 + (dot[1] - my) ** 2 <= 20 ** 2:
+                    dot[0] = random.randint(50, WIDTH-50)
+                    dot[1] = random.randint(50, HEIGHT-50)
+                    
+    screen.fill((0, 0, 0))
+    
+    for dot in dots:
+        pygame.draw.circle(screen, (255, 255, 255), dot, 20)
+        
+    pygame.display.flip()
