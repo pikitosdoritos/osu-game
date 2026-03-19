@@ -35,7 +35,7 @@ def generating_dots():
         x = random.randint(50, WIDTH-50)
         y = random.randint(50, HEIGHT-50)
         
-        if position_valid(x, y):
+        if position_valid(x, y): 
             dots.append([x, y])
             
 generating_dots()
