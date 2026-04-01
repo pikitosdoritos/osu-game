@@ -4,7 +4,7 @@ import random
 pygame.init()
 pygame.display.set_caption("OSU")
 
-WIDTH, HEIGHT = 800, 800
+WIDTH, HEIGHT = 1000, 800
 
 radius = 20
 gap = 10
